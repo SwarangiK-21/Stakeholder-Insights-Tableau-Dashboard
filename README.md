@@ -54,7 +54,7 @@ The dashboard was built against a written requirements brief ([TABLEAU/requireme
 ## 📂 Repository contents
 
 ```
-Stakeholder-Insights-and-Performance-Dashboard-Tableau-/
+Stakeholder-Insights-Tableau-Dashboard/
 ├── TABLEAU/
 │   ├── dashboard.jpeg            # Screenshot of the finished dashboard
 │   └── requirements_brief.jpg    # The requirements the dashboard was built against
